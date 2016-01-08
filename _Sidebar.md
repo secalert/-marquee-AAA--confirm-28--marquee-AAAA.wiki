@@ -1,1 +1,1 @@
-["/><marquee>AAA]("/><marquee>AAA)
+["/><marquee>AAA](‮"/><marquee>AAA)
