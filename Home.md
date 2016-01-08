@@ -1,0 +1,2 @@
+Welcome to the -marquee-AAA wiki!
+"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA"/><marquee>AAA
